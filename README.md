@@ -11,7 +11,7 @@ A modern, responsive personal portfolio website showcasing professional experien
   - Hero/Landing with call-to-action
   - About Me
   - Professional Experience (Timeline view)
-  - Education
+  - Education (including both Master's degrees)
   - Skills & Expertise
   - Patents
   - Contact Information
@@ -143,9 +143,19 @@ Changes will be live in a few minutes.
    - CSS and JS are optimized
    - Uses system fonts with Google Fonts as fallback
 
-## 📝 License
+## 📝 Contact Information
 
-This is your personal portfolio. All rights reserved.
+The site includes:
+- Phone: (858) 205-3039
+- Location: San Diego, CA
+- LinkedIn: linkedin.com/in/williamgleim
+- X (Twitter): @billgleim
+
+## 📚 Education Highlighted
+
+- Master of Science in Computer Science - University of Colorado, Boulder
+- Master of Science in Computational Neuroscience & Cognitive Science - UC San Diego
+- Bachelor of Science in Cognitive Science - UC San Diego
 
 ## 🙋‍♂️ Questions?
 

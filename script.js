@@ -114,4 +114,3 @@ window.addEventListener('scroll', () => {
         heroBackground.style.transform = `translateY(${scrolled * 0.5}px)`;
     }
 });
-
